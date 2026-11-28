@@ -1,0 +1,3 @@
+- I am ready to start my life's work
+- What happened with Ajarak
+- What does this mean?
