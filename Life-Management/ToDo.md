@@ -9,8 +9,6 @@ Receiving opportunities
 - LinkedIn profile, add projects
 - Github
 
-Browse job listings
-
 Research
 - Companies
 - People

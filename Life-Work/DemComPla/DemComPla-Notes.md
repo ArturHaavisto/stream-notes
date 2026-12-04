@@ -24,3 +24,4 @@ This name represents all communication and collaboration solutions, not just a p
 	- A feature to get a notification when the information/topic has had new developments
 - Easy view to see and curate own interests. Multiple algorithms
 - Users have their own personalized views and notes and there is a way to compare those in general or on a specific topic with other users via an invite.
+- A way to use the platform could be: see a post -> write a comment -> AI redirects to where the same thing has been said -> Decide whether you want to just accept someone else's comment or post your own

@@ -1,0 +1,7 @@
+- How does it feel when no obstacles between life-work
+- The plan forward
+	- What does it mean?
+	- Outlines
+- Show Gamifying Politics project result
+- Realizing I can do research now
+- Start doing DemComPla research by listing out different apps
