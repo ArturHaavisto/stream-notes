@@ -1,4 +1,5 @@
 # Life-Management
+- MSDU demo -> Share the demo -> (maybe kipnuni website) -> find people -> find opportunities to get money/move out -> (kipnuni help)
 
 # Skills-and-Knowledge
 

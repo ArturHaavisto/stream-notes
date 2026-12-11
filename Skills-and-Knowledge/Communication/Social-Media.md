@@ -13,7 +13,7 @@ Wrld
 
 eYou
 
-X Social
+W Social
 
 
 # Random ideas

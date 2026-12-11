@@ -1,0 +1,10 @@
+- How I came up with Mingsodu
+- What is Mingsodu
+- Motivation
+	- Status on excitement about mingsodu
+- Creating mingsodu goals
+- Showing some msdu screenshots
+- Working on msdu priority feature list
+- Going through my future path
+- Designing a new thumbnail
+- Researching Helper of Humanity

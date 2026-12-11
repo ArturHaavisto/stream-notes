@@ -14,13 +14,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Life-Work/Youtube-Stream-notes/Stream 108.md",
+                "file": "Life-Work/Youtube-Stream-notes/Stream 109.md",
                 "mode": "source",
                 "source": false
               },
               "pinned": true,
               "icon": "lucide-file",
-              "title": "Stream 108"
+              "title": "Stream 109"
             }
           },
           {
@@ -73,41 +73,46 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Life-Management/Plan.md",
+                "file": "Skills-and-Knowledge/Communication/Social-Media.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Plan"
+              "title": "Social-Media"
             }
           },
           {
             "id": "a4cea599b2aacc34",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Life-Work/DemComPla/DemComPla-Notes.md",
+                "file": "Life-Work/Mingsodu/MSDU-Notes.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "DemComPla-Notes"
+              "title": "MSDU-Notes"
             }
           },
           {
             "id": "1bb3a3b2e80293c9",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Life-Work/DemComPla/DCP-Drawing.md"
+                "file": "Life-Work/Mingsodu/MSDU-Drawing.md"
               },
+              "pinned": true,
               "icon": "excalidraw-icon",
-              "title": "DCP-Drawing"
+              "title": "MSDU-Drawing"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -274,13 +279,27 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "7d8182951c7a6a52",
+  "active": "fa9e0ec6a686546e",
   "lastOpenFiles": [
-    "Life-Work/DemComPla/DCP-Drawing.md",
-    "Life-Management/Plan.md",
-    "Life-Work/DemComPla/DemComPla-Notes.md",
+    "Life-Work/Mingsodu/MSDU-Drawing.md",
+    "Life-Management/Images/thumbnail-youtube.jpeg",
+    "Life-Work/Youtube-Stream-notes/Stream 109.md",
     "Life-Management/large-canvas.excalidraw.md",
+    "Skills-and-Knowledge/Communication/Social-Media.md",
+    "Life-Management/Images/IMG_20251002_170730.jpg",
+    "Life-Work/Mingsodu/MSDU-Notes.md",
+    "Life-Management/Images/thumbnail-look-at-title.png",
+    "Life-Management/Todo.md",
+    "Life-Management/Vision.md",
+    "Life-Management/Plan.md",
     "Life-Work/Youtube-Stream-notes/Stream 108.md",
+    "Life-Management/Images/Screenshot_20261204_111415_com_zhiliaoapp_musically_LivePlayActivity.jpg",
+    "Life-Management/Images/Screenshot_20261204_113853_com_instagram_android_ModalActivity.jpg",
+    "Life-Management/Images/Screenshot_20261204_111112_com_zhiliaoapp_musically_MainActivity.jpg",
+    "Life-Management/Images/Screenshot_20261204_111118_com_zhiliaoapp_musically_MainActivity.jpg",
+    "Life-Management/Images/Screenshot_20261204_111058_com_zhiliaoapp_musically_MainActivity.jpg",
+    "Life-Management/Images/Screenshot_20261204_111017_com_zhiliaoapp_musically_MainActivity.jpg",
+    "Life-Management/Images/Screenshot_20261204_111051_com_zhiliaoapp_musically_MainActivity.jpg",
     "Life-Management/My-Productivity.md",
     "Life-Management/Ajarak.md",
     "Life-Management/Backlog.md",
@@ -288,9 +307,7 @@
     "Life-Management/Productivity-notes.md",
     "Life-Work/Life-Work-notes.md",
     "Life-Work/Solution-ideas.md",
-    "Life-Management/Todo.md",
     "Life-Work/Spreading-inspiration-motivation.md",
-    "Life-Management/Vision.md",
     "Life-Work/Youtube-Stream-notes/Stream 107.md",
     "Life-Work/Youtube-Stream-notes/Stream 106.md",
     "Life-Work/Youtube-Stream-notes/Stream 105.md",
@@ -299,10 +316,7 @@
     "Life-Work/Youtube-Stream-notes/Stream 102.md",
     "Life-Work/Youtube-Stream-notes/Stream 101.md",
     "Life-Work/Kipnuni-website/KW-Notes.md",
-    "Life-Work/Kipnuni-website/KW-drawing.md",
-    "Life-Work/Kipnuni-website/Now-page.md",
     "Life-Work/Kipnuni-website/KW-canvas.canvas",
-    "Life-Work/Youtube-Stream-notes/Stream 100.md",
     "Excalidraw",
     "Life-Work/Kipnuni-Technique/changing-feelings-method.pdf",
     "Skills-and-Knowledge/Video-Editing/Projects",
@@ -310,20 +324,10 @@
     "Skills-and-Knowledge/Collaboration",
     "Skills-and-Knowledge/Communication/Languages",
     "Skills-and-Knowledge/World-Peace/World-Peace-canvas.canvas",
-    "Life-Work/DemComPla",
-    "Skills-and-Knowledge/4infographic-map-computer-science.png",
+    "Life-Work/Mingsodu",
     "Skills-and-Knowledge/Tools/git-cheat-sheet-education.pdf",
     "Skills-and-Knowledge/Programming/Linkedin_Posts_2024_Blue (1).pdf",
     "Skills-and-Knowledge/World-Peace/Global Peace Initiatives Research Overview.pdf",
-    "Life-Management/Images/Pasted Image 20260712133711_983.png",
-    "Life-Management/Images/Pasted image 20260326214007.png",
-    "Life-Management/Images/Pasted image 20260308214017.png",
-    "Life-Management/Images/Pasted Image 20260216001042_219.png",
-    "Life-Management/Images/Pasted Image 20260216001042_175.png",
-    "Life-Management/Images/Pasted image 20260208140904.png",
-    "Life-Management/Images/Pasted image 20260208140856.png",
-    "Life-Management/Images/Pasted image 20260208140900.png",
-    "Life-Management/Images/Pasted image 20260208135633.png",
     "Life-Work/World-Peace/Democracy/Taiwan/Untitled.canvas",
     "Life-Management/Schedule.canvas",
     "Life-Work/Coaching/Untitled.canvas"
