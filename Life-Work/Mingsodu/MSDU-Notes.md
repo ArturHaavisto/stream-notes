@@ -35,6 +35,8 @@ This name represents all communication and collaboration solutions, not just a p
 - What about humor?
 - How to create a few "most" common viewpoints? Isn't it easy to fabricate one and make it popular?
 - Daily topic.
+- A reward for contributing to ratings/selecting specific opinion
+- Customized palette of what data/ratings to give. Default ones or trending ones available to choose form as well.
 
 # Random features
 - Layered information

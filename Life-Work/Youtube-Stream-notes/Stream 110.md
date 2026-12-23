@@ -1,0 +1,7 @@
+- Positive future for humanity in the age of AI
+- Are we at a point where the thinking should be given to ai?
+- For AI, is it better for humans to have dictatorships and divided world or world peace and democracy?
+- Using Kipnuni Technique to create optimism for the future
+- Start using AI to figure out my goals
+- Do research about similar goals to Mingsodu
+- Showcase epsteinnetwork.org
